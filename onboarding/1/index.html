@@ -244,6 +244,18 @@
         u.searchParams.set('rid', rid);
         cta.href = u.toString();
       } catch (e) {}
+      // An athlete whose onboarding is in the Prodigy app does the PAR-Q and intake there, not on these forms.
+      // Ask the server (yes or no for this record id only); on any failure or after 4 seconds, the forms stay.
+      if (!window.fetch) return;
+      cta.style.visibility = 'hidden';
+      var shown = false;
+      function show() { if (!shown) { shown = true; cta.style.visibility = 'visible'; } }
+      setTimeout(show, 4000);
+      fetch('https://lch.prodigyathletics.ca/api/onboarding/home', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ rid: rid })
+      }).then(function (r) { return r.json(); }).then(function (d) {
+        if (d && d.app && d.url) { window.location.replace(d.url); } else { show(); }
+      }).catch(show);
     })();
   </script>
 </body>
