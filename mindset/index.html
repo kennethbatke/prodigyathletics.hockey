@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ironclad Mindset | Prodigy Athletics</title>
-  <meta name="description" content="The exact confidence system used in our private coaching program, yours for $99. Video based, daily actions, same day results.">
+  <meta name="description" content="The exact confidence system used in our private coaching program, yours for $99 USD. Video based, daily actions, same day results.">
   <meta name="robots" content="noindex">
   <meta property="og:title" content="Ironclad Mindset | Prodigy Athletics">
-  <meta property="og:description" content="The exact confidence system used in our $5,000 private coaching program, yours for $99.">
+  <meta property="og:description" content="The exact confidence system used in our private coaching program, yours for $99 USD.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -38,6 +38,8 @@
     .bullets { list-style: none; margin: 30px auto 0; display: inline-flex; flex-direction: column; gap: 10px; text-align: left; }
     .bullets li { font-size: 16px; color: var(--text); padding-left: 26px; position: relative; }
     .bullets li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
+    .fine { font-size: 14px; color: var(--text-muted); margin: 14px auto 0; }
+    .fine a { color: var(--accent); }
     footer { padding: 40px 24px 30px; text-align: center; margin-top: 60px; border-top: 1px solid var(--border); }
     footer p { font-size: 13px; color: var(--text-muted); }
     footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
@@ -49,7 +51,7 @@
 <div class="page">
   <a href="/" class="logo"><img src="/logo.svg" alt="Prodigy Athletics"></a>
 
-  <h1>The exact confidence system used in our $5,000 private coaching program, <u>yours for $99</u>.</h1>
+  <h1>The exact confidence system used in our private coaching program, <u>yours for $99 USD</u>.</h1>
 
   <p class="watch">Watch This First:</p>
   <div class="video">
@@ -57,13 +59,16 @@
   </div>
 
   <p class="bridge">If that resonated with you, here's your next step.</p>
-  <a class="cta" href="https://www.skool.com/the-locker-room-6503/classroom/7df72993" onclick="trackCta()">Get the Ironclad Mindset for $99</a>
+  <a class="cta" href="https://buy.stripe.com/9B6eVf8MQcPcgGDgaacbC1b" onclick="trackCta()">Get the Ironclad Mindset for $99</a>
+  <p class="fine">Pay, pick a password, start Day 1. One time, no refunds. Tax is added in Canada.</p>
 
   <ul class="bullets">
     <li>Video based. No PDFs.</li>
     <li>Daily actions. Same day results.</li>
     <li>Bonus module unlocks on completion.</li>
   </ul>
+
+  <p class="fine" style="margin-top:34px">Bought it on Skool? You don't pay again. Email <a href="mailto:support@prodigyathletics.ca">support@prodigyathletics.ca</a>.</p>
 </div>
 
 <footer>
@@ -84,7 +89,7 @@ const metaPixelId = '2092599024666125';
   fbq('init', metaPixelId);
   fbq('track', 'PageView');
 })();
-function trackCta() { if (window.fbq) { try { fbq('track', 'InitiateCheckout', { content_name: 'ironclad_mindset', value: 99, currency: 'CAD' }); } catch (e) {} } }
+function trackCta() { if (window.fbq) { try { fbq('track', 'InitiateCheckout', { content_name: 'ironclad_mindset', value: 99, currency: 'USD' }); } catch (e) {} } }
 </script>
 </body>
 </html>
